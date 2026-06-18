@@ -5,7 +5,7 @@ This repository contains a full functional simulation of the **SAP-1 (Simple-As-
 
 The architecture handles basic operational instructions, demonstrating how data flows across an 8-bit bus between specialized hardware registers, memory units, and an Arithmetic Logic Unit (ALU).
 
-Developed as part of the **Computer Architecture and Design** course at the University of Science and Technology.
+Developed as part of the **Computer Architecture and Design** course at the University of Science and Technology in zewailcity.
 
 ---
 
